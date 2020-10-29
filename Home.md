@@ -14,4 +14,4 @@ Oct- 28
 
 Je cree un compte amazon
 
-J'ai pas mi ma carte de creidt ,car j'en est pas beoisn pour utiliser le cloud amazon 
+J'ai pas mi ma carte de creidt ,car j'en est pas besoin pour utiliser le cloud amazon 
