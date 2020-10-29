@@ -9,3 +9,9 @@ Journal de Bord
 Oct-27
 
 Xin a deja un compte amazon 
+
+Oct- 28 
+
+Je cree un compte amazon
+
+J'ai pas mi ma carte de creidt ,car j'en est pas beoisn pour utiliser le cloud amazon 
