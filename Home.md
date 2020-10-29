@@ -14,6 +14,6 @@ Oct- 28
 
 Je cree un compte amazon
 
-J'ai pas mi ma carte de creidt ,car j'en est pas besoin pour utiliser le cloud amazon. je ne peut pas mettre de images malheuresement ,exept celle-ce:
+J'ai pas mi ma carte de creidt ,car j'en est pas besoin pour utiliser le cloud amazon. je ne peut pas mettre de images malheuresement ,exept celle-ci:
 ![](https://media.corporate-ir.net/media_files/IROL/17/176060/Oct18/Amazon%20logo.PNG)
 
