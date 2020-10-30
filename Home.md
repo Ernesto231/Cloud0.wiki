@@ -35,4 +35,6 @@ M'informer que ces informations sont sauvegarde dans une base de donners:https:/
 
 On va maintenenant travail sur google cloud
 
+https://console.cloud.google.com/ ceci est le login
+
 
