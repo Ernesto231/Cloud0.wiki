@@ -27,4 +27,11 @@ Apprendre comment utiliser cloud aws (https://aws.amazon.com/fr/what-is-cloud-co
 30 Oct :
 Décider de commencer avec google cloud en premier (https://cloud.google.com)
 Créer un acc de google cloud (xin et Ernesto)
+rencontrer le même problème que AWS, on doit ajouter notre crad de crédit ...
 
+Créer un acc de Azure could (https://azure.microsoft.com/en-us/services/cloud-services/)
+rencontrer le même problème que AWS, on doit ajouter notre crad de crédit ...
+
+Donc, on a décidé pour la première semaine, on apprendre juste comment utiliser le .jar de notre projet intégre (cependant il y a beaucoup de bug, ex: les bugs des testes et il y a beacoup de merge à faire aussi) et apprendre comment utiliser les servies des chaques cloud.
+1- leur fonctionnalité
+2- comment implémenter
