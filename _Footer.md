@@ -23,3 +23,8 @@ Apprendre comment utiliser cloud aws (https://aws.amazon.com/fr/what-is-cloud-co
 1- comprendre qu'est-ce que cloud aws est.
 2- Qui utilise le cloud computing.
 3- Avantages du cloud computing.
+
+30 Oct :
+Décider de commencer avec google cloud en premier (https://cloud.google.com)
+Créer un acc de google cloud (xin et Ernesto)
+
