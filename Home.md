@@ -21,7 +21,18 @@ Oct-30
 
 Realiser que pour vraiment bien faire un compte amazon il faut mettre les information de notre card de credit sur amazon
 
+Your service sign-up is almost complete!
+Thanks for signing up with Amazon Web Services. Your services may take up to 24 hours to fully activate. If you’re unable to access AWS services after that time, here are a few things you can do to expedite the process:
+
+Make sure you provided all necessary information during signup. Complete your AWS registration.
+Check your email to see if you have received any requests for additional information. If you have, please respond to those emails with the information requested.
+Verify your credit card information is correct. Also, check your credit card activity to see if there’s a $1 authorization (this is not a charge). You may need to contact your card issuer to approve the authorization.
+If the problem persists, please contact Support:
+
 M'informer que ces informations sont sauvegarde dans une base de donners:https://forums.commentcamarche.net/forum/affich-13852205-amazone-fr-et-paypal#:~:text=le%20probl%C3%A8me%20avec%20amazone%20c,celles%20de%20votre%20carte%20visa.&text=AMAZON%20NE%20PREND%20PAS%20PAYPAL.
 
+
+
 On va maintenenant travail sur google cloud
+
 
