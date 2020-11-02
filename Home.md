@@ -40,3 +40,9 @@ https://console.cloud.google.com/ ceci est le login
 1-nov
 
 Xin a perdu son internet
+
+Faire les plan de demon pour cree un compte aws et jar
+
+2-nov  
+comme xin a perdu sont electriciter on a commit tout aujourd'hui
+
