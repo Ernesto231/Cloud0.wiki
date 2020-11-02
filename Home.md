@@ -44,8 +44,9 @@ https://console.cloud.google.com/ ceci est le login
 
 Xin a perdu son internet
 
-Faire les plan de demo pour cree un compte aws et jar
 
-2-nov  
+
+2-nov 
+Faire les plan de demo pour cree un compte aws et jar
 comme xin a perdu sont electriciter on a commit tout aujourd'hui
 
