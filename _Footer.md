@@ -37,10 +37,10 @@ Donc, on a décidé pour la première semaine, on apprendre juste comment utilis
 2- comment implémenter
 
 1 Nov
-écrire le démo pour comment installer jar du projet, mais xin n'a pas peut push, car une panne d'électricité est arrivé.
+écrire le démo pour comment installer jar du projet (avec ERnesto), mais xin n'a pas peut push, car une panne d'électricité est arrivé.
 
 2 Nov
 corriger les erreurs français du démo et push le word dans GITHUB
 AWS: on a réalisé qu'on n'a même pas besoin d'inscrire la card de crédit pour login. Dans le fond, quand on est arrivé èa l'étap pour inscrire notre card de crédit, on peut déjà quuitte la page, et login dans AWS.
 Donc, on redécide de commecer avec AWS cloud, après Google cloud
-
+Plan démo sur créer un acc de AWS "Cloud" avec Ernesto 
