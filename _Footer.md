@@ -35,3 +35,10 @@ rencontrer le même problème que AWS, on doit ajouter notre crad de crédit ...
 Donc, on a décidé pour la première semaine, on apprendre juste comment utiliser le .jar de notre projet intégre (cependant il y a beaucoup de bug, ex: les bugs des testes et il y a beacoup de merge à faire aussi) et apprendre comment utiliser les servies des chaques cloud.
 1- leur fonctionnalité
 2- comment implémenter
+
+1 Nov
+écrire le démo pour comment installer jar du projet, mais xin n'a pas peut push, car une panne d'électricité est arrivé.
+
+2 Nov
+corriger les erreurs français du démo et push le word dans GITHUB
+
