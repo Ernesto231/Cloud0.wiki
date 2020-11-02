@@ -37,4 +37,6 @@ On va maintenenant travail sur google cloud
 
 https://console.cloud.google.com/ ceci est le login
 
+31-oct
 
+Xin a perdu son internet
