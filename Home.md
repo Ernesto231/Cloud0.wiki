@@ -35,6 +35,9 @@ M'informer que ces informations sont sauvegarde dans une base de donners:https:/
 
 On va maintenenant travail sur google cloud
 
+rendre compte que c'est la même chose
+aussi pour azure
+
 https://console.cloud.google.com/ ceci est le login
 
 1-nov
