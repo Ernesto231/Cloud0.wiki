@@ -50,3 +50,7 @@ Xin a perdu son internet
 Faire les plan de demo pour cree un compte aws et jar
 comme xin a perdu sont electriciter on a commit tout aujourd'hui
 
+5 Nov vidéo : https://www.youtube.com/watch?v=6RrqytT0-I8 (apprendre comment utiliser AWS EC2 avec spring, dans le fond comprendre comme implémenter dans AWS) créer un carte de crédit prépayer avec RBC (http://www.rbcbanqueroyale.com/corpprepaid/features.html)
+
+J'ai acheter une carte visa cadeau de vanilla(50$)
+Le compte mazon me permete d'utiliser ses fonctionnaliter :)
