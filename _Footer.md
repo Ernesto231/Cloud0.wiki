@@ -48,4 +48,4 @@ Plan démo sur créer un acc de AWS "Cloud" avec Ernesto
 5 Nov
 vidéo : 
 https://www.youtube.com/watch?v=6RrqytT0-I8 (apprendre comment utiliser AWS EC2 avec spring, dans le fond comprendre comme implémenter dans AWS)
-créer un carte de crédit prépayer avec RBC (http://www.rbcbanqueroyale.com/corpprepaid/features.html)
+créer un carte de crédit prépayer avec RBC (http://www.rbcbanqueroyale.com/corpprepaid/features.html) (cependant, Ernesto a acheté une carte, donc j'arrête)
