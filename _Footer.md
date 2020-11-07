@@ -52,4 +52,4 @@ créer un carte de crédit prépayer avec RBC (http://www.rbcbanqueroyale.com/co
 
 6 Nov
 Plan démo de AWS service s3 avec Ernesto
-Bug: on est bloqué dans devolp avec Elastic Beanstalk (dans le fond, il y a des problemes avec le http)
+Bug: on est bloqué dans devolp avec Elastic Beanstalk (dans le fond, il y a des problemes avec le http), on voulait faire aussi avec lambda, mais notre file jar est trop gros
