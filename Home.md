@@ -56,11 +56,20 @@ J'ai acheter une carte visa cadeau de vanilla(50$)
 Le compte mazon me permete d'utiliser ses fonctionnaliter :)
 
 06 Nov 
+https://www.youtube.com/watch?v=rvxucBBDlPQ ici c'est pour utiliser le Elastic Beans
 
-tester les fonctionnalitet de S3
 
-S3 fonctionner https://test-s301.s3.ca-central-1.amazonaws.com/tuimspfcauppbj-0.0.1-SNAPSHOT.jar
+Tester les fonctionnaliter des service s3
 
-Elastic beans ne fonctionne pas
+S3 fonctionner pour toute le monde pour qu'il telecharge se jar: https://test-s301.s3.ca-central-1.amazonaws.com/tuimspfcauppbj-0.0.1-SNAPSHOT.jar
+
+Elastic beans ne fonctionne pas.
+
+Il a des problems de https genre.
+On peut upload mais les test ne fonctionner pas
+
+Le plan de demo sur comme utiliser S3 fut fait.
+
+
 
 
