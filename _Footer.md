@@ -49,3 +49,7 @@ Plan démo sur créer un acc de AWS "Cloud" avec Ernesto
 vidéo : 
 https://www.youtube.com/watch?v=6RrqytT0-I8 (apprendre comment utiliser AWS EC2 avec spring, dans le fond comprendre comme implémenter dans AWS)
 créer un carte de crédit prépayer avec RBC (http://www.rbcbanqueroyale.com/corpprepaid/features.html) (cependant, Ernesto a acheté une carte, donc j'arrête)
+
+6 Nov
+Plan démo de AWS service s3 avec Ernesto
+Bug: on est bloqué dans devolp avec Elastic Beanstalk (dans le fond, il y a des problemes avec le http)
