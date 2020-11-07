@@ -57,7 +57,9 @@ Le compte mazon me permete d'utiliser ses fonctionnaliter :)
 
 06 Nov 
 https://www.youtube.com/watch?v=rvxucBBDlPQ ici c'est pour utiliser le Elastic Beans
+https://www.youtube.com/watch?v=8AuWB9o6bEo ceci nous a apris a upload un ficher jar dans un bucket S3
 
+On a essayer d'utiliser le lambda ,mais notre jar est trop grand ,donc il fallait utiliser le service S3
 
 Tester les fonctionnaliter des service s3
 
