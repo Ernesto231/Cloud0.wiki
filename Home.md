@@ -54,3 +54,13 @@ comme xin a perdu sont electriciter on a commit tout aujourd'hui
 
 J'ai acheter une carte visa cadeau de vanilla(50$)
 Le compte mazon me permete d'utiliser ses fonctionnaliter :)
+
+06 Nov 
+
+tester les fonctionnalitet de S3
+
+S3 fonctionner https://test-s301.s3.ca-central-1.amazonaws.com/tuimspfcauppbj-0.0.1-SNAPSHOT.jar
+
+Elastic beans ne fonctionne pas
+
+
