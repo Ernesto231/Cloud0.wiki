@@ -56,3 +56,6 @@ Bug: on est bloqué dans devolp avec Elastic Beanstalk (dans le fond, il y a des
 video : 
 https://www.youtube.com/watch?v=PKjbuxnispM&t=243s (mettre le projet avec Elastic Beanstalk) failed
 https://www.youtube.com/watch?v=L3dYocCSU-E&t=879s (mettre le file jar sur S3 de AWS) réussi
+
+8 Nov
+Plan démo de AWS service Elastic Beanstalk avec Ernesto
