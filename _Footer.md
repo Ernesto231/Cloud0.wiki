@@ -59,3 +59,5 @@ https://www.youtube.com/watch?v=L3dYocCSU-E&t=879s (mettre le file jar sur S3 de
 
 8 Nov
 Plan démo de AWS service Elastic Beanstalk avec Ernesto
+cependant, on a eu des problemes: ecrit dans le word
+on a essayé aussi avec RDS, mais on a realize qu'on doit payer, donc on a arrêtré
