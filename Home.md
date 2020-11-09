@@ -73,7 +73,7 @@ On peut upload mais les test ne fonctionner pas
 Le plan de demo sur comme utiliser S3 fut fait.
 
 8-nov
-
+Plan démo de AWS service Elastic Beanstalk avec Xincependant, on a eu des problemes: ecrit dans le word on a essayé aussi avec RDS, mais on a realize qu'on doit payer, donc on a arrêtré
 
 
 
