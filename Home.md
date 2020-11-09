@@ -72,6 +72,8 @@ On peut upload mais les test ne fonctionner pas
 
 Le plan de demo sur comme utiliser S3 fut fait.
 
+8-nov
+
 
 
 
