@@ -61,3 +61,11 @@ https://www.youtube.com/watch?v=L3dYocCSU-E&t=879s (mettre le file jar sur S3 de
 Plan démo de AWS service Elastic Beanstalk avec Ernesto
 cependant, on a eu des problemes: ecrit dans le word
 on a essayé aussi avec RDS, mais on a realize qu'on doit payer, donc on a arrêtré
+
+9 Nov
+Deployer RDS avec notre projet:
+video : 
+https://www.youtube.com/watch?v=Ng_zi11N4_c (devployer RDS free tier avec Mysql)
+https://www.youtube.com/watch?v=Tbf7F42tcBw (devployer RDS free tier avec Mysql)
+refaire le jar, puisquil est trop gros
+
