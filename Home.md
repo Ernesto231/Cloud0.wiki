@@ -81,4 +81,9 @@ video :
 https://www.youtube.com/watch?v=Ng_zi11N4_c (devployer RDS free tier avec Mysql)
 https://www.youtube.com/watch?v=Tbf7F42tcBw (devployer RDS free tier avec Mysql)
 refaire le jar, puisquil est trop gros
+retester refaire reterster refaire 
+tester rds avec notre jar fonctionne
+faire s3 rendre compte que s3 ser a rien
+refaire reterster refaire retester rrefaire retester 
+Elastic bean
 
