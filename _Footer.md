@@ -69,3 +69,5 @@ https://www.youtube.com/watch?v=Ng_zi11N4_c (devployer RDS free tier avec Mysql)
 https://www.youtube.com/watch?v=Tbf7F42tcBw (devployer RDS free tier avec Mysql)
 refaire le jar, puisquil est trop gros
 
+11 Nov
+Plan démo avec Ernesto sur RDS
