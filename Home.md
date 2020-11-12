@@ -87,3 +87,5 @@ faire s3 rendre compte que s3 ser a rien
 refaire reterster refaire retester rrefaire retester 
 Elastic bean
 
+11 Nov
+Plan démo avec Ernesto sur RDS
