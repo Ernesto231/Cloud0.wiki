@@ -88,4 +88,4 @@ refaire reterster refaire retester rrefaire retester
 Elastic bean
 
 11 Nov
-Plan démo avec Ernesto sur RDS
+Plan démo avec Xin sur RDS
