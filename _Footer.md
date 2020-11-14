@@ -71,3 +71,6 @@ refaire le jar, puisquil est trop gros
 
 11 Nov
 Plan démo avec Ernesto sur RDS
+
+13 Nov
+clean trello, mettre le temps terminé sur les taches done.
