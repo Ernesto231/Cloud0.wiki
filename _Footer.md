@@ -74,3 +74,14 @@ Plan démo avec Ernesto sur RDS
 
 13 Nov
 clean trello, mettre le temps terminé sur les taches done.
+
+18 
+Nov préparation Acc auzre (rencotre probl, infinie loading pour inscrire les infos de cart crédit)
+On décide de commencer avec Google cloud
+Vidéo: https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azureplat-generic&redirectURL=https:%2F%2Fazure.microsoft.com%2Fen-us%2Fget-started%2Fwelcome-to-azure%2F&l=en-us (deployer projet sprint boot sur azure service)
+
+19 Nov
+on a retesté pour inscrire un acc de azure, mais on a encoré le même probl, infinie loading...
+plan crée un acc de google cloud service
+
+19 Nov 
