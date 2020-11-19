@@ -106,5 +106,8 @@ https://www.youtube.com/watch?v=Eo4eCJ_PJ-w ceci m'aurait permit de d'employer a
 
 Xin va utiliser sa vrait carte de visa
 
+Je vais faire un video sur le problems rencontrer
+
+
 
 
