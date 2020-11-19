@@ -89,3 +89,16 @@ Elastic bean
 
 11 Nov
 Plan démo avec Xin sur RDS
+
+19 Nov 
+
+parlait avec le prof sur le travailler a remettre
+
+Il demande azure demain
+
+Paniquer
+
+Travail sur azure maitnenrtne
+
+Je viens de update notre branche azure
+
