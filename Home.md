@@ -102,3 +102,6 @@ Travail sur azure maitnenrtne
 
 Je viens de update notre branche azure
 
+https://www.youtube.com/watch?v=Eo4eCJ_PJ-w ceci m'aurait permit de d'employer azure dans le cloud ,mais azure n'accepter pas de carte prepayer ,alors WTF.
+
+
