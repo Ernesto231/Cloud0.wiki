@@ -108,6 +108,8 @@ Xin va utiliser sa vrait carte de visa
 
 Je vais faire un video sur le problems rencontrer
 
+https://www.youtube.com/watch?v=ZiJkEAfvFUc ceci ma permir de mettre mon project dans un sql
+
 
 
 
