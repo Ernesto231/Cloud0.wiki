@@ -110,6 +110,10 @@ Je vais faire un video sur le problems rencontrer
 
 https://www.youtube.com/watch?v=ZiJkEAfvFUc ceci ma permir de mettre mon project dans un sql
 
+video:
+deployer notre projet spring boot sur app engine:
+1- https://www.youtube.com/watch?v=qx_T6-EKkBE (il user cloud sdk et gcloud init)
+2- https://www.youtube.com/watch?v=WT8pDwsmPSs (créer un porjet java directement avec le id de cloud)
+3- https://www.youtube.com/watch?v=uPpMcG4txjM (utiliser le terminant du cloud et git clone notre projet)
 
-
-
+4- https://www.youtube.com/watch?v=ZiJkEAfvFUc (lié google database avec mysql)
