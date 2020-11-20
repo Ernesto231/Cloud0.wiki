@@ -90,7 +90,7 @@ Elastic bean
 11 Nov
 Plan démo avec Xin sur RDS
 
-19 Nov 
+18 19 Nov 
 
 parlait avec le prof sur le travailler a remettre
 
