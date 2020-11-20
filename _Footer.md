@@ -82,6 +82,14 @@ Vidéo: https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azurepl
 
 19 Nov
 on a retesté pour inscrire un acc de azure, mais on a encoré le même probl, infinie loading...
-plan crée un acc de google cloud service
+plan démo créer un acc de google cloud service
+plan démo app engine
+plan démo databse mysel
 
-19 Nov 
+video:
+deployer notre projet spring boot sur app engine:
+1- https://www.youtube.com/watch?v=qx_T6-EKkBE (il user cloud sdk et gcloud init)
+2- https://www.youtube.com/watch?v=WT8pDwsmPSs (créer un porjet java directement avec le id de cloud)
+3- https://www.youtube.com/watch?v=uPpMcG4txjM (utiliser le terminant du cloud et git clone notre projet)
+
+4- https://www.youtube.com/watch?v=ZiJkEAfvFUc (lié google database avec mysql)
