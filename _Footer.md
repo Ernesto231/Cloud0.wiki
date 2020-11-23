@@ -115,3 +115,13 @@ problemematique:
 https://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException (site du problème)
 
 En conclusion, est-ce qu'on peut créer un nouvelle projet avec crud, car le projet intégre est un peu trop gros et les permissions sont pas autorizées
+
+23 Nov
+update trello, mettre les tash plan démo google et azure à done
+créer new tash, corriger bugs et chercher les avantages/ désavantages de chaque cloud
+
+bug fix:
+mysql: sur google et azure
+dans application.properties: ajouter server timezone
+hybernate ajouter creat-drop
+et changer version mysql 5 à 8
