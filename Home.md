@@ -90,15 +90,15 @@ Elastic bean
 11 Nov
 Plan démo avec Xin sur RDS
 
-18 19 Nov 
+19Nov 
 
-parlait avec le prof sur le travailler a remettre
+Parlait avec le prof sur le travailler a remettre
 
 Il demande azure demain
 
-Paniquer
+Je panique
 
-Travail sur azure maitnenrtne
+Je travailer sur azure maintenant
 
 Je viens de update notre branche azure
 
@@ -106,7 +106,7 @@ https://www.youtube.com/watch?v=Eo4eCJ_PJ-w ceci m'aurait permit de d'employer a
 
 Xin va utiliser sa vrait carte de visa
 
-Je vais faire un video sur le problems rencontrer
+Je vais faire un video sur le problems rencontrer avec azure ques ces server sont down,donc on va travailler avec google cloud
 
 https://www.youtube.com/watch?v=ZiJkEAfvFUc ceci ma permir de mettre mon project dans un sql
 
@@ -117,3 +117,20 @@ deployer notre projet spring boot sur app engine:
 3- https://www.youtube.com/watch?v=uPpMcG4txjM (utiliser le terminant du cloud et git clone notre projet)
 
 4- https://www.youtube.com/watch?v=ZiJkEAfvFUc (lié google database avec mysql)
+Ces video nous on permi mettre notre code github dans le google cloud ce qui nous a permit aussi de faire run le code dans le  cloud tecniquement.
+Au a aussi peur faire un base de donenr sql avec google cloud
+
+nov 22
+
+deployer notre projet spring boot sur app service (Azure) lien: https://docs.microsoft.com/zh-tw/azure/app-service/deploy-ftp (site officiel de window qui t'aide pour utiliser pp services) https://filezilla-project.org/download.php?type=client (download FileZilla) docs.microsoft.com/zh-tw/azure/app-service/quickstart-java?pivots=platform-linux (copier le projet java derectement du github comme google cloud) vidédo: https://www.youtube.com/watch?v=7gJVMzfjHpQ (deploiement projet java sur Azure)
+
+problemematique: 1- mon projet de java ne fonction plus, donc j'ai effacé et re git clone le projet 2- download FileZilla, mais au lien de donwload client, j'ai download server 3- à la dernière étap, c'est-à-dire vérifier si le projet web fonction, il ne fonctione pas, cependant sur auzre service et filezilla ils ont tous écrire réussir 4- probleme avec appache maven https://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException (site du problème)
+
+En conclusion, est-ce qu'on peut créer un nouvelle projet avec crud, car le projet intégre est un peu trop gros et les permissions sont pas autorizées
+
+Aussi implementation de sql avec azure https://www.youtube.com/watch?v=fJEfBqWwcL0
+
+Tout fonctionne excepter mettre notre code avec ce sql.
+Le problem est n'est pas nous c'est le project multitier
+
+Comme xin la conclus il faut utilizer un code petit pour tester dans le futur
