@@ -107,5 +107,7 @@ vidédo:
 https://www.youtube.com/watch?v=7gJVMzfjHpQ (deploiement projet java sur Azure)
 
 problemematique:
-mon projet de java ne fonction plus, donc j'ai effacé et re git clone le projet
-download FileZilla, mais au lien de donwload client, j'ai download server
+1- mon projet de java ne fonction plus, donc j'ai effacé et re git clone le projet
+2- download FileZilla, mais au lien de donwload client, j'ai download server
+3- à la dernière étap, c'est-à-dire vérifier si le projet web fonction, il ne fonctione pas, cependant sur auzre service et filezilla ils ont tous écrire réussir
+
