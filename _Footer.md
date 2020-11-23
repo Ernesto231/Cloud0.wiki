@@ -91,5 +91,21 @@ deployer notre projet spring boot sur app engine:
 1- https://www.youtube.com/watch?v=qx_T6-EKkBE (il user cloud sdk et gcloud init)
 2- https://www.youtube.com/watch?v=WT8pDwsmPSs (créer un porjet java directement avec le id de cloud)
 3- https://www.youtube.com/watch?v=uPpMcG4txjM (utiliser le terminant du cloud et git clone notre projet)
-
 4- https://www.youtube.com/watch?v=ZiJkEAfvFUc (lié google database avec mysql)
+
+22 Nov
+Démo:
+créer acc azure
+App service
+
+deployer notre projet spring boot sur app service (Azure)
+lien: 
+https://docs.microsoft.com/zh-tw/azure/app-service/deploy-ftp (site officiel de window qui t'aide pour utiliser pp services)
+https://filezilla-project.org/download.php?type=client (download FileZilla)
+docs.microsoft.com/zh-tw/azure/app-service/quickstart-java?pivots=platform-linux (copier le projet java derectement du github comme google cloud)
+vidédo:
+https://www.youtube.com/watch?v=7gJVMzfjHpQ (deploiement projet java sur Azure)
+
+problemematique:
+mon projet de java ne fonction plus, donc j'ai effacé et re git clone le projet
+download FileZilla, mais au lien de donwload client, j'ai download server
