@@ -97,6 +97,7 @@ deployer notre projet spring boot sur app engine:
 Démo:
 créer acc azure
 App service
+database sql
 
 deployer notre projet spring boot sur app service (Azure)
 lien: 
