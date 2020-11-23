@@ -134,3 +134,13 @@ Tout fonctionne excepter mettre notre code avec ce sql.
 Le problem est n'est pas nous c'est le project multitier
 
 Comme xin la conclus il faut utilizer un code petit pour tester dans le futur
+
+23 Nov
+update trello, mettre les tash plan démo google et azure à done
+créer new tash, corriger bugs et chercher les avantages/ désavantages de chaque cloud
+
+bug fix:
+mysql: sur google et azure
+dans application.properties: ajouter server timezone
+hybernate ajouter creat-drop
+et changer version mysql 5 à 8
