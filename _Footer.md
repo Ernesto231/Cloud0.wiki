@@ -110,4 +110,7 @@ problemematique:
 1- mon projet de java ne fonction plus, donc j'ai effacé et re git clone le projet
 2- download FileZilla, mais au lien de donwload client, j'ai download server
 3- à la dernière étap, c'est-à-dire vérifier si le projet web fonction, il ne fonctione pas, cependant sur auzre service et filezilla ils ont tous écrire réussir
+4- probleme avec appache maven 
+https://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException (site du problème)
 
+En conclusion, est-ce qu'on peut créer un nouvelle projet avec crud, car le projet intégre est un peu trop gros et les permissions sont pas autorizées
