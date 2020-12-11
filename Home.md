@@ -144,3 +144,32 @@ mysql: sur google et azure
 dans application.properties: ajouter server timezone
 hybernate ajouter creat-drop
 et changer version mysql 5 à 8
+
+28, 29 Nov
+Chercher les avantages et les désavantages de AWS
+
+Site, Commentaire sur AWS :
+- https://aws.amazon.com/fr/application-hosting/benefits/ (avatanges)
+- https://www.ideematic.com/actualites/2017/12/avantages-cloud-computing-entreprises/#:~:text=Le%20cloud%20computing%20est%20en,aux%20entreprises%20et%20aux%20utilisateurs. (avantages)
+- https://fr.hostadvice.com/hosting-company/amazon-web-services-reviews/(désavantages)
+- https://portal.aws.amazon.com/billing/signup?type=resubscribe#/paymentinformation (type de payement)
+
+30 Nov, 1 Déc
+Chercher les avantages et les désavantages de Google
+Site, Commentaire sur Google :
+- https://www.capterra.fr/reviews/170983/google-cloud-platform (les commentaires sur google cloud service)
+
+2, 3 Déc
+Chercher les avantages et les désavantages de azure
+Site, Commentaire sur Azure : 
+- https://www.websiteplanet.com/web-hosting/microsoft-azure/#features (les commentaires sur azure)
+
+10 Déc
+PowerPoint pour notre présentation (cependant on ne peut pas push un ppt sur git)
+Trello:
+mettre tous les tash done à done
+
+Site:
+Définition cloud :
+https://www.lebigdata.fr/definition-cloud-computing 
+https://www.ideematic.com/actualites/2017/12/avantages-cloud-computing entreprises/#:~:text=Le%20cloud%20computing%20est%20en,aux%20entreprises%20et%20aux%20utilisateurs
